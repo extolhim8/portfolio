@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GloryCast, by Ernesto Ilagan IV</title>
+<meta name="description" content="GloryCast: free church presentation software in C# and WPF, with a web planner and a phone remote.">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:type" content="website">
+<meta property="og:title" content="GloryCast, by Ernesto Ilagan IV">
+<meta property="og:description" content="GloryCast: free church presentation software in C# and WPF, with a web planner and a phone remote.">
+<link rel="canonical" href="https://ernestoilagan.netlify.app/work/glorycast.html">
+<meta property="og:url" content="https://ernestoilagan.netlify.app/work/glorycast.html">
+<meta property="og:image" content="https://ernestoilagan.netlify.app/social.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400..800&display=swap">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="wrap top">
+<a href="../index.html">Ernesto Ilagan IV</a>
+<nav aria-label="Main">
+<a href="../index.html#work">Work</a><a href="../index.html#experience">Experience</a><a href="../index.html#skills">Skills</a><a href="../resume.html">Resume</a><a href="#contact">Contact</a>
+</nav>
+</header>
+<main id="main">
+<div class="wrap case-head">
+<h1>GloryCast</h1>
+<p class="lead">Free Windows software that runs a church’s big screen, with a planner for the worship team and a phone remote.</p>
+<div class="actions"><a class="btn solid" href="https://glorycast.netlify.app">Open the planner</a><a class="btn" href="https://github.com/extolhim8/glorycast-releases/releases">Releases on GitHub</a></div><p class="cap">The planner first asks who you are. Choose “Try it with an example” to see a sample service with three old hymns.</p>
+<dl class="facts"><div><dt>Status</dt><dd>Used in services at my church. Official release January 1, 2027</dd></div><div><dt>When</dt><dd>January 2026 – present, in my free time</dd></div><div><dt>My part</dt><dd>Idea, design, development and testing, with Claude as coding assistant</dd></div><div><dt>Built with</dt><dd>C#, .NET 10, WPF, Windows Forms, LibVLC, WebView2, ASP.NET Core, NDI</dd></div></dl>
+</div>
+<div class="wrap">
+<figure><div class="show c-navy"><img class="shot" src="../img/glorycast-song-1200.webp" srcset="../img/glorycast-song-720.webp 720w, ../img/glorycast-song-1200.webp 1200w, ../img/glorycast-song-2000.webp 2000w" sizes="(max-width: 1240px) 92vw, 1130px" width="2000" height="1069" alt="GloryCast with a schedule on the left, the words of Amazing Grace in the middle and a preview of the big screen on the right" fetchpriority="high"></div><figcaption class="cap">The operator’s window. The songs in these pictures are old hymns in the public domain. <a class="full" href="../img/glorycast-song-2000.webp">Open the large picture of the GloryCast window</a></figcaption></figure>
+<section class="prose"><h2>The problem</h2><div class="body"><p>A church service is live, and the person at the desk is usually a volunteer. They have to find the next song, fix a typo or look up a verse, and none of that should appear in front of the room. The singers’ monitor and the livestream need different pictures from the same computer.</p></div></section>
+<section class="prose"><h2>What it does</h2><div class="body"><ul>
+<li>Shows lyrics, Bible passages in English and Tagalog, pictures, video, cameras, PowerPoint and web pages.</li>
+<li>Gives singers their own stage monitor, and gives the livestream its own output, through NDI (video over the network) or a browser source in OBS (streaming software).</li>
+<li>Has an emergency hold screen, on-screen alerts and one button that recovers the outputs.</li>
+<li>Imports song libraries from EasyWorship, OpenLP, FreeShow, Holyrics and OpenLyrics, among others.</li>
+<li>Updates itself, and checks a digital signature before it installs anything.</li>
+<li>Includes more than 120 built-in help articles.</li></ul></div></section>
+<figure class="gap"><div class="show c-lilac"><div class="phones"><div class="phone"><img src="../img/planner-lineup-780.webp" srcset="../img/planner-lineup-400.webp 400w, ../img/planner-lineup-780.webp 780w" sizes="(max-width: 700px) 42vw, 280px" width="780" height="1688" alt="The planner listing three hymns for Sunday" loading="lazy" decoding="async"></div><div class="phone"><img src="../img/planner-song-780.webp" srcset="../img/planner-song-400.webp 400w, ../img/planner-song-780.webp 780w" sizes="(max-width: 700px) 42vw, 280px" width="780" height="1688" alt="One song in the band view, with key, capo and song parts" loading="lazy" decoding="async"></div><div class="phone"><img src="../img/remote-lyrics-720.webp" srcset="../img/remote-lyrics-400.webp 400w, ../img/remote-lyrics-720.webp 720w" sizes="(max-width: 700px) 42vw, 280px" width="720" height="1744" alt="The phone remote, with a button for each verse and chorus" loading="lazy" decoding="async"></div></div></div><figcaption class="cap">The planner for vocals and for the band, and the phone remote. The service shown is made up.</figcaption></figure>
+<section class="prose"><h2>The planner and the remote</h2><div class="body"><p>Our worship team agrees on songs, keys and chords before Sunday, and does it in the planner from their phones. It is one web page that changes with the person’s role: vocals, music director, band, tech or congregation. The finished plan opens on the church computer.</p>
+<p>Each church’s plans are stored in its own Google Drive, not in a database I run. The remote is served by the church computer itself, so it works over the church Wi-Fi after a phone is paired.</p></div></section>
+<section class="prose"><h2>Problems I had to solve</h2><div class="body"><h3>Typing must not reach the room</h3><p>While the operator edits, the audience screens keep a separate copy of what is live. The copy is replaced only when the operator goes live again.</p>
+<h3>A keyboard freeze that spread to other programs</h3><p>With a file dialog open, typing became slow in every program on the computer. The cause was GloryCast’s own system-wide keyboard hook, which waited on a busy thread. The fix takes the hook out while a file dialog is open.</p>
+<h3>Slow slide changes</h3><p>Moving to the next live slide took 265 ms on my test computer. After I measured each step and removed repeated work, it took 32 ms.</p>
+<h3>Two people editing one plan</h3><p>When two devices change the same plan, the planner can keep both sets of changes and merge them item by item. A test applies 300 random pairs of edits and checks that added songs are kept and none is doubled.</p></div></section>
+<section class="prose"><h2>How it is tested</h2><div class="body"><p>GloryCast has its own test programs. One compares every line break in the preview with the real output, and another drives the actual window. The run of the 16 automatic test programs on December 29, 2026, recorded more than 19,000 checks with no failures. Each check is one small comparison. The tests that need the real window run separately.</p></div></section>
+<section class="prose"><h2>Where it stands</h2><div class="body"><p>It runs services at my own church, and the worship team plans with it. The planner is open to anyone. Early versions are already on GitHub, and the official release date is January 1, 2027. The source code is private.</p></div></section>
+<nav class="next" aria-label="More projects"><a href="../index.html#work">All projects</a><a href="church-website.html">Next: Church website that syncs with a spreadsheet</a></nav>
+</div>
+</main>
+<footer class="contact" id="contact">
+<div class="wrap">
+<h2>Get in touch</h2>
+<p class="open">I’m open to any role in data, automation or software.</p>
+<a class="mail" href="mailto:ernestoilagan08@gmail.com">ernestoilagan08@gmail.com</a>
+<div class="actions">
+<a class="btn solid" href="../resume.html">Resume</a>
+<a class="btn" href="https://github.com/extolhim8">GitHub</a>
+</div>
+</div>
+</footer>
+<div class="wrap foot"><span>Ernesto Ilagan IV</span><span>Quezon City, Philippines</span></div>
+</body>
+</html>

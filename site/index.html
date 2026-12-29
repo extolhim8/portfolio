@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ernesto Ilagan IV, data conversion and automation</title>
+<meta name="description" content="Computer engineer in Quezon City working in data conversion, automation and software. Maker of GloryCast, PlantCard and other tools.">
+<meta name="theme-color" content="#ffbe3d">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Ernesto Ilagan IV, data conversion and automation">
+<meta property="og:description" content="Computer engineer in Quezon City working in data conversion, automation and software. Maker of GloryCast, PlantCard and other tools.">
+<link rel="canonical" href="https://ernestoilagan.netlify.app/">
+<meta property="og:url" content="https://ernestoilagan.netlify.app/">
+<meta property="og:image" content="https://ernestoilagan.netlify.app/social.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400..800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="bar">
+<header class="wrap top">
+<span style="font-weight:600">Computer engineer, Quezon City</span>
+<nav aria-label="Main">
+<a href="#work">Work</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="resume.html">Resume</a><a href="#contact">Contact</a>
+</nav>
+</header>
+</div>
+<main id="main">
+<div class="hero">
+<div class="wrap hero-grid">
+<div>
+<h1>Ernesto Ilagan IV</h1>
+<p class="lead">I’m a computer engineer working in data conversion and automation. I move data between systems, automate the steps around it, and build the software when no ready product fits.</p>
+<p class="now">I convert healthcare data at Infinit-O. Outside work I built GloryCast, presentation software for church services.</p>
+<div class="actions"><a class="btn solid" href="#work">See the work</a><a class="btn" href="resume.html">Resume</a></div>
+</div>
+<figure class="stage">
+<div class="window"><img src="img/glorycast-song-1200.webp" srcset="img/glorycast-song-720.webp 720w, img/glorycast-song-1200.webp 1200w, img/glorycast-song-2000.webp 2000w" sizes="(max-width: 960px) 110vw, 900px" width="2000" height="1069" alt="GloryCast on Windows: a song schedule on the left, the words of Amazing Grace being edited in the middle, and a preview of the big screen on the right" fetchpriority="high"></div>
+<div class="phone"><img src="img/remote-lyrics-720.webp" srcset="img/remote-lyrics-400.webp 400w, img/remote-lyrics-720.webp 720w" sizes="(max-width: 960px) 23vw, 180px" width="720" height="1744" alt="The GloryCast phone remote, showing the same song" fetchpriority="high"></div>
+<figcaption>GloryCast, and the phone that controls it</figcaption>
+</figure>
+</div>
+</div>
+
+<div class="wrap glance">
+<dl class="facts">
+<div><dt>Now</dt><dd>Data Conversion Specialist at Infinit-O, and part-time Data Engineer</dd></div>
+<div><dt>Data and automation</dt><dd>SQL Server, MySQL, Python, PowerShell, n8n, Make.com, Google Sheets</dd></div>
+<div><dt>Software</dt><dd>C# and .NET, TypeScript, JavaScript, PHP</dd></div>
+<div><dt>Education</dt><dd>BS Computer Engineering, Polytechnic University of the Philippines, 2024</dd></div>
+</dl>
+</div>
+
+<section class="wrap block" id="work">
+<div class="intro"><h2>Selected work</h2>
+<p>The source code of most projects is private. I’m glad to walk through my own projects on a call.</p></div>
+
+<div class="work">
+
+<article class="piece w12 split">
+<div class="panel c-lilac"><div class="pair three"><div class="phone"><img src="img/planner-lineup-780.webp" srcset="img/planner-lineup-400.webp 400w, img/planner-lineup-780.webp 780w" sizes="210px" width="780" height="1688" alt="The planner on a phone, listing three hymns for a Sunday service" loading="lazy" decoding="async"></div><div class="phone"><img src="img/planner-live-780.webp" srcset="img/planner-live-400.webp 400w, img/planner-live-780.webp 780w" sizes="210px" width="780" height="1688" alt="The band view, with chords above the words of Holy, Holy, Holy" loading="lazy" decoding="async"></div><div class="phone"><img src="img/remote-screen-720.webp" srcset="img/remote-screen-400.webp 400w, img/remote-screen-720.webp 720w" sizes="210px" width="720" height="1744" alt="The phone remote, with Blackout, Clear words and alert buttons" loading="lazy" decoding="async"></div></div></div>
+<div class="text">
+<h3>GloryCast, its planner and phone remote</h3>
+<p>Windows software for a church’s big screen: lyrics, Bible passages, video, cameras and slides. While the operator edits, the screen stays frozen on what is live, so a half-typed line never shows.</p>
+<p>The worship team plans songs and chords on their phones, and a phone can run the screen over the church Wi-Fi.</p>
+<p class="meta"><strong>Used in services at my church. Official release January 1, 2027.</strong> In development since January 2026, in my free time. C#, .NET 10, WPF, NDI, JavaScript, Google Apps Script</p>
+<a class="go main" href="work/glorycast.html">How GloryCast works</a><a class="go" href="https://glorycast.netlify.app">Open the planner</a>
+</div>
+</article>
+
+<article class="piece w12 split">
+<div class="panel c-sand"><ol class="flow" role="list" aria-label="The three parts of the automation"><li><strong>Download</strong> Fetches the client files that staff used to download by hand</li><li><strong>Process</strong> Checks, converts and indexes them, ready for data entry</li><li><strong>Track</strong> Follows data entry, checking and updates until the work goes back to the client</li></ol></div>
+<div class="text">
+<h3>Download, Process and Track automation</h3>
+<p>At Precision Data Solutions, staff downloaded client files by hand in FileZilla, for many clients and subprojects. The files then had to be checked, converted and indexed before data entry could start, and followed until the finished work went back to the client.</p>
+<p>I led the people who developed the automation for this work.</p>
+<p class="meta"><strong>At work, 2025–2026.</strong> n8n, PHP. Described without client names</p>
+</div>
+</article>
+
+<article class="piece w7">
+<div class="panel c-sky"><img class="bleed" src="img/church-calendar-1600.webp" srcset="img/church-calendar-900.webp 900w, img/church-calendar-1600.webp 1600w" sizes="(max-width: 700px) 105vw, 780px" width="1600" height="1423" alt="A monthly church calendar with sample events and filters by group and by kind of activity" loading="lazy" decoding="async"></div>
+<div class="text">
+<h3>Church website that syncs with a spreadsheet</h3>
+<p>A public site with its own admin panel, member accounts, bookings and calendar. Member records are built to sync both ways with the office’s Google Sheet. If both sides changed the same detail, an admin chooses which to keep.</p>
+<p class="meta"><strong>Online for the church’s review, not launched yet.</strong> TypeScript, Next.js, Payload CMS, PostgreSQL</p>
+<a class="go main" href="work/church-website.html">How the website works</a>
+</div>
+</article>
+
+<article class="piece w5">
+<div class="panel c-rose"><img class="bleed" src="img/attendance-dashboard-1800.webp" srcset="img/attendance-dashboard-1000.webp 1000w, img/attendance-dashboard-1800.webp 1800w" sizes="(max-width: 700px) 105vw, 560px" width="1800" height="1312" alt="An attendance dashboard with totals and a monthly bar chart, filled with invented data" loading="lazy" decoding="async"></div>
+<div class="text">
+<h3>Attendance tracker and annual planner</h3>
+<p>Two Google Sheets systems for church teams. Formulas turn easy-to-fill calendars into clean tables, scripts handle backups and the yearly rollover, and members get a read-only dashboard.</p>
+<p class="meta"><strong>Tracker in use, planner being prepared for 2027.</strong> Google Sheets, Apps Script. Data shown is invented</p>
+<a class="go main" href="work/google-sheets.html">How the sheets work</a>
+</div>
+</article>
+
+<article class="piece w5">
+<div class="panel c-mint"><ol class="flow" role="list" aria-label="How the insurance assistant handled a message"><li><strong>Customer</strong> “How much is car insurance?”</li><li><strong>n8n workflow</strong> Reads the customer’s message</li><li><strong>Google Sheet</strong> Gives the product and its facts</li><li><strong>Reply</strong> Answers, and links the right quote form</li></ol></div>
+<div class="text">
+<h3>Messenger assistants: one built, one designed</h3>
+<p>An insurance assistant that looked answers up in a Google Sheet and sent the right quotation form, and a full design for taking wholesale orders by chat.</p>
+<p class="meta"><strong>Both discontinued.</strong> The insurance assistant worked on Messenger until the agency changed its priorities. The ordering assistant was designed but not built. n8n, OpenAI, Graph API</p>
+<a class="go main" href="work/messenger-assistants.html">What I built and designed</a>
+</div>
+</article>
+
+<article class="piece w7">
+<div class="panel c-leaf"><img class="fill center" src="img/plantcard-banner-1024.webp" srcset="img/plantcard-banner-640.webp 640w, img/plantcard-banner-1024.webp 1024w" sizes="(max-width: 700px) 160vw, 940px" width="1024" height="500" alt="PlantCard, Duel of Roots: a potted rose facing a potted violet on a wooden table" loading="lazy" decoding="async"></div>
+<div class="text">
+<h3>PlantCard: Duel of Roots</h3>
+<p>A free two-player card game for Android and the browser. Both players choose in secret, the cards flip together, and the server replays online matches to settle the result.</p>
+<p class="meta"><strong>On Google Play and the web.</strong> JavaScript, and a Node.js server with no npm packages</p>
+<a class="go main" href="work/plantcard.html">How PlantCard works</a><a class="go" href="https://play.google.com/store/apps/details?id=ph.plantcard.twa">Google Play</a>
+</div>
+</article>
+
+<article class="piece w7">
+<div class="panel c-slate"><img class="bleed" src="img/ptz-window-1440.webp" srcset="img/ptz-window-800.webp 800w, img/ptz-window-1440.webp 1440w" sizes="(max-width: 700px) 105vw, 780px" width="1440" height="940" alt="The simulator of the camera controller: three drawn people, with number 2 marked as being followed" loading="lazy" decoding="async"></div>
+<div class="text">
+<h3>PTZ camera controller</h3>
+<p>A small Windows panel that moves a USB pan-tilt-zoom camera smoothly and stops it reliably. Following one chosen person works in the simulator so far.</p>
+<p class="meta"><strong>Working prototype, still in testing.</strong> Python, PySide6, ONNX Runtime, OpenCV</p>
+<a class="go main" href="work/ptz-controller.html">How the controller works</a>
+</div>
+</article>
+
+<article class="piece w5">
+<div class="panel c-moss"><img class="fill" src="img/bontoc-page-1360.webp" srcset="img/bontoc-page-800.webp 800w, img/bontoc-page-1360.webp 1360w" sizes="(max-width: 700px) 150vw, 860px" width="1360" height="900" alt="The Bontoc website: its title over layered green mountain shapes" loading="lazy" decoding="async"></div>
+<div class="text">
+<h3>The Bontoc: from a Word document to a website</h3>
+<p>A Python script reads a Word document and rebuilds a whole website from it with one command. My brother researched and wrote the content, about the Bontoc people of Mountain Province. I built the site.</p>
+<p class="meta"><strong>Live on the web.</strong> Python, HTML, CSS</p>
+<a class="go main" href="https://the-bontoc.netlify.app">Open The Bontoc</a>
+</div>
+</article>
+
+</div>
+</section>
+
+<section class="wrap block">
+<h2>Client work and earlier projects</h2>
+<div class="rows" style="margin-top:28px">
+<div class="row"><h3>Websites for two small businesses</h3><p>Designed and published as a freelancer, for an insurance agency in 2024 and a construction and engineering company in 2025.</p><p class="side">Live client sites, kept private. Canva, Jotform</p></div>
+<div class="row"><h3>LEAP learning portal</h3><p>College design project where I was the research leader of a team of four: a customized Moodle site on a Raspberry Pi touchscreen device, tried by 100 students and teachers.</p><p class="side">Finished, 2024. Moodle, SCSS, Raspberry Pi</p></div>
+<div class="row"><h3>Data science salaries</h3><p>Cleaned and explored a public salary dataset in pandas, then repeated the work in PySpark.</p><p class="side">College coursework, 2023. Python, pandas, PySpark</p></div>
+<div class="row"><h3>Chord Transpose: Notes</h3><p>A mobile app that keeps lyrics and chords together and changes the key with a slider.</p><p class="side">Internship project, 2023. Python, Kivy, SQLite</p></div>
+</div>
+</section>
+
+<section class="wrap block jobs" id="experience">
+<h2>Experience</h2>
+<div class="rows" style="margin-top:28px">
+<div class="row"><p class="side">Jul 2026 – present</p><div><h3>Data Conversion Specialist</h3><p class="quiet">Infinit-O</p><ul><li>Convert and migrate healthcare practice data from legacy applications into an electronic health record system.</li><li>Prepare, check and correct data with SQL Server, MySQL, Excel, and Python and PowerShell scripts.</li><li>Work with clients by email and phone, track cases in Salesforce, and follow HIPAA requirements.</li></ul></div></div>
+<div class="row"><p class="side">Aug 2026 – present</p><div><h3>Data Engineer, part-time</h3><p class="quiet">Something Something Digital</p><ul><li>Move data from Google Sheets into the Productive app through API integrations.</li><li>Build the mapping, transformation and loading steps in Make.com.</li></ul></div></div>
+<div class="row"><p class="side">Apr 2025 – Jul 2026</p><div><h3>Programmer</h3><p class="quiet">Precision Data Solutions Corp.</p><ul><li>Led the people who developed the Download, Process and Track automation, from fetching client files to sending the finished work back.</li><li>Scheduled and maintained PHP automation with crontab and Windows Task Scheduler.</li><li>Supported the move to a web-based system, meant to reduce operating cost.</li><li>Wrote Python tools for text-to-JSON conversion and database lookups, and handled IT support.</li></ul></div></div>
+<div class="row"><p class="side">Nov 2024 – present</p><div><h3>Web and Software Developer, freelance</h3><p class="quiet">Independent</p><ul><li>Designed and published websites for two small businesses.</li><li>Developing a website and admin system for a local church, not launched yet.</li></ul></div></div>
+<div class="row"><p class="side">Jan – Apr 2025</p><div><h3>Social Media Manager and Assistant</h3><p class="quiet">A non-life insurance agency</p><ul><li>Assisted with client inquiries, quotations and policy creation.</li><li>Maintained the company website and its Google Sheets.</li></ul></div></div>
+<div class="row"><p class="side">Jan 2023 – Jan 2024</p><div><h3>Data Entry and Data Analyst</h3><p class="quiet">Epiphany Scents</p><ul><li>Organized, checked and analyzed data in Google Sheets, and improved product listings on TikTok Shop and Shopee.</li></ul></div></div>
+<div class="row"><p class="side">Sep – Oct 2023<br>Sep – Oct 2022</p><div><h3>Internships</h3><p class="quiet">Unified Internship Program (2023); Erovoutika (2022)</p><ul><li>Mobile app developer with Python and Kivy in 2023. Website administrator and events committee head in 2022.</li></ul></div></div>
+</div>
+</section>
+
+<section class="wrap block" id="skills">
+<div class="two">
+<div>
+<h2 style="margin-bottom:26px">Skills</h2>
+<dl class="skills">
+<dt>Data</dt><dd>SQL Server (SSMS), MySQL, PostgreSQL, SQLite, Excel, Google Sheets, data mapping and migration, XML and JSON</dd>
+<dt>Automation</dt><dd>Python, PowerShell, PHP, n8n, Make.com, Google Apps Script, crontab, Windows Task Scheduler, API integrations</dd>
+<dt>Software</dt><dd>C# and .NET (WPF, WinForms), TypeScript, Next.js, JavaScript, Node.js, PySide6, HTML and CSS, Git</dd>
+<dt>Systems and support</dt><dd>Linux, SSH, RDP, VPN, FTP and SFTP, Salesforce cases, Confluence, client email and phone support</dd>
+</dl>
+<h3 style="margin-top:44px">How I work</h3>
+<p style="margin-top:8px;max-width:62ch">I write down requirements and decisions, measure before I change things, and test on the real equipment. I build with AI coding assistants, mostly Claude Code: I set the requirements and the rules, test the result and decide what ships.</p>
+</div>
+<div>
+<h2 style="margin-bottom:26px">Education</h2>
+<ul class="plain">
+<li><strong>BS Computer Engineering</strong>Polytechnic University of the Philippines, 2020–2024. Consistent President’s Lister. General average (GWA) 1.293 on a scale where 1.00 is the highest grade, equivalent to Magna Cum Laude standing</li>
+<li><strong>STEM strand, senior high school</strong>Datamex College of Saint Adeline, 2018–2020. Valedictorian, With Highest Honors</li>
+<li><strong>Civil Service Examination</strong>Passed, Professional Level</li>
+<li><strong>DataCamp certificates</strong>Python, SQL and Databases, Data Visualization and Statistics, Data Engineering Fundamentals, Excel for Data Analysis</li>
+</ul>
+</div>
+</div>
+</section>
+</main>
+
+<footer class="contact" id="contact">
+<div class="wrap">
+<h2>Get in touch</h2>
+<p class="open">I’m open to any role in data, automation or software.</p>
+<a class="mail" href="mailto:ernestoilagan08@gmail.com">ernestoilagan08@gmail.com</a>
+<div class="actions">
+<a class="btn solid" href="resume.html">Resume</a>
+<a class="btn" href="https://github.com/extolhim8">GitHub</a>
+</div>
+</div>
+</footer>
+<div class="wrap foot"><span>Ernesto Ilagan IV</span><span>Quezon City, Philippines</span></div>
+</body>
+</html>

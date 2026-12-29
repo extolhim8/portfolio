@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PTZ camera controller, by Ernesto Ilagan IV</title>
+<meta name="description" content="A Windows controller for USB pan-tilt-zoom cameras with reliable stops, and person tracking tested in simulation. Python and PySide6.">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:type" content="website">
+<meta property="og:title" content="PTZ camera controller, by Ernesto Ilagan IV">
+<meta property="og:description" content="A Windows controller for USB pan-tilt-zoom cameras with reliable stops, and person tracking tested in simulation. Python and PySide6.">
+<link rel="canonical" href="https://ernestoilagan.netlify.app/work/ptz-controller.html">
+<meta property="og:url" content="https://ernestoilagan.netlify.app/work/ptz-controller.html">
+<meta property="og:image" content="https://ernestoilagan.netlify.app/social.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400..800&display=swap">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="wrap top">
+<a href="../index.html">Ernesto Ilagan IV</a>
+<nav aria-label="Main">
+<a href="../index.html#work">Work</a><a href="../index.html#experience">Experience</a><a href="../index.html#skills">Skills</a><a href="../resume.html">Resume</a><a href="#contact">Contact</a>
+</nav>
+</header>
+<main id="main">
+<div class="wrap case-head">
+<h1>PTZ camera controller</h1>
+<p class="lead">A small Windows panel that moves a USB pan-tilt-zoom camera smoothly and stops it reliably. Following one chosen person works in the simulator so far.</p>
+
+<dl class="facts"><div><dt>Status</dt><dd>Working prototype, still in testing</dd></div><div><dt>When</dt><dd>November 2026 – present</dd></div><div><dt>My part</dt><dd>Requirements, hands-on camera tests and development, with Claude as coding assistant</dd></div><div><dt>Built with</dt><dd>Python, PySide6, DirectShow, ONNX Runtime with YOLOX, OpenCV, OBS WebSocket</dd></div></dl>
+</div>
+<div class="wrap">
+<figure><div class="show c-slate"><div class="mixed"><img class="shot" src="../img/ptz-window-1440.webp" srcset="../img/ptz-window-800.webp 800w, ../img/ptz-window-1440.webp 1440w" sizes="(max-width: 1240px) 92vw, 1130px" width="1440" height="940" alt="The simulator view: three drawn people with boxes around them, and number 2 marked as being followed" fetchpriority="high"><img class="shot narrow" src="../img/ptz-panel-706.webp" srcset="../img/ptz-panel-400.webp 400w, ../img/ptz-panel-706.webp 706w" sizes="(max-width: 700px) 240px, 330px" width="706" height="1200" alt="The control panel, with a joystick, zoom, focus, tracking, presets and a Stop button" fetchpriority="high"></div></div><figcaption class="cap">The built-in simulator, which draws people so tracking can be tested without a camera, and the control panel. <a class="full" href="../img/ptz-window-1440.webp">Open the large picture of the simulator</a></figcaption></figure>
+<section class="prose"><h2>The problem</h2><div class="body"><p>The camera sits at the front of the room and the tech booth is at the back, out of reach of the infrared remote. The control app we had could start a movement but not stop it, so the camera ran until it hit its limit. OBS (streaming software) and Zoom also needed the camera’s picture at the same time.</p></div></section>
+<section class="prose"><h2>What I found by measuring</h2><div class="body"><h3>Why it never stopped</h3><p>Tests on the real camera showed that one movement setting makes it ignore the stop command. The app avoids that setting, sends every stop twice and gives each move a time limit, so a watchdog ends it if the app stalls.</p>
+<h3>Diagonals on a camera without diagonals</h3><p>Pan and tilt share one control. Switching quickly between the two start commands keeps both motors running, and the video showed movement in both directions in 98 to 100% of frames.</p>
+<h3>Smoother zoom</h3><p>Below a certain zoom level, the lens ignores new targets while it is moving. When zoom was held, the picture stood still in 20 to 33% of video frames. Queuing short steps removed those pauses.</p>
+<h3>Sharing the camera</h3><p>The app sends commands without opening the camera’s video. For tracking it reads the picture from OBS, so OBS and Zoom can keep using the camera.</p></div></section>
+<section class="prose"><h2>Following one person</h2><div class="body"><p>The app finds people in the picture, compares clothing colors and stays with the one you chose. If that person is lost, the camera holds still instead of jumping to somebody else. Because the picture arrives late, it also predicts where the camera already is. In simulation this took 2 motor starts instead of the 43 my earlier version needed.</p></div></section>
+<section class="prose"><h2>Where it stands</h2><div class="body"><p>Manual control has been measured on the real camera. Tracking works in the simulator, and still has to be proven on a real person in a real room. There are 105 automated tests, all passing on December 23, 2026. The source code is private for now.</p></div></section>
+<nav class="next" aria-label="More projects"><a href="../index.html#work">All projects</a><a href="google-sheets.html">Next: Attendance tracker and annual planner</a></nav>
+</div>
+</main>
+<footer class="contact" id="contact">
+<div class="wrap">
+<h2>Get in touch</h2>
+<p class="open">I’m open to any role in data, automation or software.</p>
+<a class="mail" href="mailto:ernestoilagan08@gmail.com">ernestoilagan08@gmail.com</a>
+<div class="actions">
+<a class="btn solid" href="../resume.html">Resume</a>
+<a class="btn" href="https://github.com/extolhim8">GitHub</a>
+</div>
+</div>
+</footer>
+<div class="wrap foot"><span>Ernesto Ilagan IV</span><span>Quezon City, Philippines</span></div>
+</body>
+</html>

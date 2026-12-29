@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Church website that syncs with a spreadsheet, by Ernesto Ilagan IV</title>
+<meta name="description" content="A church website with an admin panel, member accounts and two-way Google Sheet sync, in Next.js, Payload CMS and PostgreSQL.">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Church website that syncs with a spreadsheet, by Ernesto Ilagan IV">
+<meta property="og:description" content="A church website with an admin panel, member accounts and two-way Google Sheet sync, in Next.js, Payload CMS and PostgreSQL.">
+<link rel="canonical" href="https://ernestoilagan.netlify.app/work/church-website.html">
+<meta property="og:url" content="https://ernestoilagan.netlify.app/work/church-website.html">
+<meta property="og:image" content="https://ernestoilagan.netlify.app/social.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400..800&display=swap">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="wrap top">
+<a href="../index.html">Ernesto Ilagan IV</a>
+<nav aria-label="Main">
+<a href="../index.html#work">Work</a><a href="../index.html#experience">Experience</a><a href="../index.html#skills">Skills</a><a href="../resume.html">Resume</a><a href="#contact">Contact</a>
+</nav>
+</header>
+<main id="main">
+<div class="wrap case-head">
+<h1>Church website that syncs with a spreadsheet</h1>
+<p class="lead">A public website for a local church, with an admin panel, member accounts and a two-way link to the office’s Google Sheet.</p>
+
+<dl class="facts"><div><dt>Status</dt><dd>Online for the church’s review, not launched yet</dd></div><div><dt>When</dt><dd>October 2026 – present</dd></div><div><dt>My part</dt><dd>Planning, design, development and testing, with Claude as coding assistant</dd></div><div><dt>Built with</dt><dd>TypeScript, Next.js, React, Payload CMS, PostgreSQL, Tailwind CSS, Netlify</dd></div></dl>
+</div>
+<div class="wrap">
+<figure><div class="show c-sky"><img class="shot" src="../img/church-calendar-1600.webp" srcset="../img/church-calendar-900.webp 900w, ../img/church-calendar-1600.webp 1600w" sizes="(max-width: 1240px) 92vw, 1130px" width="1600" height="1423" alt="The church calendar for December 2026 with sample events, and colored filters for each group" fetchpriority="high"></div><figcaption class="cap">The public calendar, shown with sample events. Visitors can filter it by group and by kind of activity. <a class="full" href="../img/church-calendar-1600.webp">Open the large picture of the calendar</a></figcaption></figure>
+<section class="prose"><h2>The problem</h2><div class="body"><p>The church had social media pages but no website. Service times and announcements were spread over many posts, while the office kept its member list in a spreadsheet it knows well.</p></div></section>
+<section class="prose"><h2>What I built</h2><div class="body"><ul>
+<li>Public pages for schedules, calendar, ministries, live services, sermons and visits.</li>
+<li>An admin panel with drafts, a “see what changed” step before publishing, version history and an audit log.</li>
+<li>Accounts with levels from member to super admin, checked on the server.</li>
+<li>Sign-up lists with waiting lists, and chapel booking that warns about clashes.</li>
+<li>A “live now” notice that follows the church’s Facebook stream, with a manual switch as backup.</li></ul></div></section>
+<section class="prose"><h2>Syncing with the office’s spreadsheet</h2><div class="body"><p>The office can keep working in its Google Sheet while members and admins edit on the website. For every shared field, the system remembers the last value it saw in the sheet, so it can tell who changed what.</p>
+<table class="rule"><thead><tr><th scope="col">Since the last sync</th><th scope="col">What happens</th></tr></thead><tbody>
+<tr><td>Only the sheet changed</td><td>The website takes the new value</td></tr>
+<tr><td>Only the website changed</td><td>The sheet takes the new value</td></tr>
+<tr><td>Both changed</td><td>Both values are kept, and an admin chooses</td></tr></tbody></table></div></section>
+<section class="prose"><h2>Other design decisions</h2><div class="body"><h3>Prayer requests are encrypted before they are saved</h3><p>Prayer and counseling requests are encrypted before they reach the database, and the key is kept somewhere else. The database and its backups hold the encrypted text.</p>
+<h3>Fast pages that keep member content apart</h3><p>Public pages are served as stored copies, which cut server requests from about 20 to 2 per page in my own measurement. Signed-in members get a separate version that is never stored.</p>
+<h3>Invitations that work only once</h3><p>An invitation is claimed in a single database update, so two people using the same link at the same moment cannot both get in.</p></div></section>
+<section class="prose"><h2>Where it stands</h2><div class="body"><p>The project has 361 automated tests and nine written architecture decisions. The site is online for the church to review, and hidden from search engines until the official launch. The nightly encrypted backup has run since December 24, 2026, and its restore is covered by a test. I keep the church unnamed here until it launches.</p></div></section>
+<nav class="next" aria-label="More projects"><a href="../index.html#work">All projects</a><a href="plantcard.html">Next: PlantCard: Duel of Roots</a></nav>
+</div>
+</main>
+<footer class="contact" id="contact">
+<div class="wrap">
+<h2>Get in touch</h2>
+<p class="open">I’m open to any role in data, automation or software.</p>
+<a class="mail" href="mailto:ernestoilagan08@gmail.com">ernestoilagan08@gmail.com</a>
+<div class="actions">
+<a class="btn solid" href="../resume.html">Resume</a>
+<a class="btn" href="https://github.com/extolhim8">GitHub</a>
+</div>
+</div>
+</footer>
+<div class="wrap foot"><span>Ernesto Ilagan IV</span><span>Quezon City, Philippines</span></div>
+</body>
+</html>

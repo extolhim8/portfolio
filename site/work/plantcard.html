@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PlantCard: Duel of Roots, by Ernesto Ilagan IV</title>
+<meta name="description" content="PlantCard: a free two-player card game on Google Play and the web, with a Node.js server that uses no npm packages.">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:type" content="website">
+<meta property="og:title" content="PlantCard: Duel of Roots, by Ernesto Ilagan IV">
+<meta property="og:description" content="PlantCard: a free two-player card game on Google Play and the web, with a Node.js server that uses no npm packages.">
+<link rel="canonical" href="https://ernestoilagan.netlify.app/work/plantcard.html">
+<meta property="og:url" content="https://ernestoilagan.netlify.app/work/plantcard.html">
+<meta property="og:image" content="https://ernestoilagan.netlify.app/social.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400..800&display=swap">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="wrap top">
+<a href="../index.html">Ernesto Ilagan IV</a>
+<nav aria-label="Main">
+<a href="../index.html#work">Work</a><a href="../index.html#experience">Experience</a><a href="../index.html#skills">Skills</a><a href="../resume.html">Resume</a><a href="#contact">Contact</a>
+</nav>
+</header>
+<main id="main">
+<div class="wrap case-head">
+<h1>PlantCard: Duel of Roots</h1>
+<p class="lead">A free two-player card game for Android and the browser. Both players choose a card in secret, and the cards flip together.</p>
+<div class="actions"><a class="btn solid" href="https://play.google.com/store/apps/details?id=ph.plantcard.twa">Google Play</a><a class="btn" href="https://plantcard-b3zo.onrender.com">Play in the browser</a></div><p class="cap">The browser version runs on free hosting and may need up to a minute to start.</p>
+<dl class="facts"><div><dt>Status</dt><dd>On Google Play and playable in the browser</dd></div><div><dt>When</dt><dd>August 2026 – present</dd></div><div><dt>My part</dt><dd>Game design, development, balancing and release, with Claude as coding assistant</dd></div><div><dt>Built with</dt><dd>JavaScript, HTML, CSS, a Node.js server with no npm packages</dd></div></dl>
+</div>
+<div class="wrap">
+<figure><div class="show c-leaf"><div class="phones"><div class="phone"><img src="../img/plantcard-duel-780.webp" srcset="../img/plantcard-duel-400.webp 400w, ../img/plantcard-duel-780.webp 780w" sizes="(max-width: 700px) 42vw, 280px" width="780" height="1264" alt="A match between a rose and a juniper, with 38 damage being dealt" fetchpriority="high"></div><div class="phone"><img src="../img/plantcard-storm-780.webp" srcset="../img/plantcard-storm-400.webp 400w, ../img/plantcard-storm-780.webp 780w" sizes="(max-width: 700px) 42vw, 280px" width="780" height="1264" alt="A thunderstorm in play, with four cards to choose from" fetchpriority="high"></div><div class="phone"><img src="../img/plantcard-deck-780.webp" srcset="../img/plantcard-deck-400.webp 400w, ../img/plantcard-deck-780.webp 780w" sizes="(max-width: 700px) 42vw, 280px" width="780" height="1264" alt="The deck builder, with counters and attack cards" fetchpriority="high"></div></div></div><figcaption class="cap">A duel, the weather and the deck builder. Player names are made up.</figcaption></figure>
+<section class="prose"><h2>The game</h2><div class="body"><p>Two plants fight over twenty days. There are 35 plant species and 120 cards. People can play on one phone, on the same Wi-Fi or over the internet, and the interface is in English, with machine translations into four more languages. There is also practice against a bot, a deck builder, ranked play and a daily puzzle.</p></div></section>
+<section class="prose"><h2>Keeping two phones in step</h2><div class="body"><p>Each phone runs the same match from the same random seed, so only the chosen cards travel over the network. That works only if both phones always reach the same result. A check plays 3,000 matches twice and compares the end states. In the run on December 23, 2026, none of them differed.</p></div></section>
+<section class="prose"><h2>Making online play fair</h2><div class="body"><h3>Secret choices stay secret</h3><p>At first, a locked card went straight to the other phone, where someone with browser tools could read it. Now the server holds the first card, says only that a card exists, and releases both together.</p>
+<h3>The server settles the result</h3><p>The server does not take a phone’s word for who won. It replays the recorded moves through the same game engine and awards ratings from that.</p>
+<h3>A bug report that led to the real cause</h3><p>A player lost ranking points although nobody had quit. One plant could skip a day number, so the server judged a finished match as unfinished. In simulated matches with that plant it happened 300 times out of 300. The server now takes the day from the engine, and a test covers it.</p></div></section>
+<section class="prose"><h2>Balancing with simulation</h2><div class="body"><p>Scripts play every plant against the others and report win rates before I change a rule. Over three rounds, the gap between the strongest and weakest plant went from 43 to about 8 percentage points in simulation. No plant is more than 5 points from even.</p></div></section>
+<section class="prose"><h2>Where it stands</h2><div class="body"><p>The game has been on Google Play since November 2026. It is free to play there and in the browser, and the browser version has a small shop with optional extras. The source code is private.</p></div></section>
+<nav class="next" aria-label="More projects"><a href="../index.html#work">All projects</a><a href="ptz-controller.html">Next: PTZ camera controller</a></nav>
+</div>
+</main>
+<footer class="contact" id="contact">
+<div class="wrap">
+<h2>Get in touch</h2>
+<p class="open">I’m open to any role in data, automation or software.</p>
+<a class="mail" href="mailto:ernestoilagan08@gmail.com">ernestoilagan08@gmail.com</a>
+<div class="actions">
+<a class="btn solid" href="../resume.html">Resume</a>
+<a class="btn" href="https://github.com/extolhim8">GitHub</a>
+</div>
+</div>
+</footer>
+<div class="wrap foot"><span>Ernesto Ilagan IV</span><span>Quezon City, Philippines</span></div>
+</body>
+</html>

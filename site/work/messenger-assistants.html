@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Messenger assistants: one built, one designed, by Ernesto Ilagan IV</title>
+<meta name="description" content="Two Facebook Messenger assistants: one built with n8n and OpenAI, one designed for wholesale orders. Both discontinued.">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Messenger assistants: one built, one designed, by Ernesto Ilagan IV">
+<meta property="og:description" content="Two Facebook Messenger assistants: one built with n8n and OpenAI, one designed for wholesale orders. Both discontinued.">
+<link rel="canonical" href="https://ernestoilagan.netlify.app/work/messenger-assistants.html">
+<meta property="og:url" content="https://ernestoilagan.netlify.app/work/messenger-assistants.html">
+<meta property="og:image" content="https://ernestoilagan.netlify.app/social.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400..800&display=swap">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="wrap top">
+<a href="../index.html">Ernesto Ilagan IV</a>
+<nav aria-label="Main">
+<a href="../index.html#work">Work</a><a href="../index.html#experience">Experience</a><a href="../index.html#skills">Skills</a><a href="../resume.html">Resume</a><a href="#contact">Contact</a>
+</nav>
+</header>
+<main id="main">
+<div class="wrap case-head">
+<h1>Messenger assistants: one built, one designed</h1>
+<p class="lead">Two assistants for businesses that answer the same questions in chat every day. One worked on Facebook Messenger, and one stopped at the design.</p>
+
+<dl class="facts"><div><dt>Status</dt><dd>Both discontinued</dd></div><div><dt>When</dt><dd>2025 and 2026</dd></div><div><dt>My part</dt><dd>Workflow, prompts and integration for the first. System design and proposal for the second, with Claude</dd></div><div><dt>Built with</dt><dd>n8n, OpenAI, Google Sheets, Facebook Graph API, Jotform</dd></div></dl>
+</div>
+<div class="wrap">
+<figure><div class="show c-mint"><ol class="flow big" role="list" aria-label="How the insurance assistant handled a message"><li><strong>Customer</strong> “How much is car insurance?”</li><li><strong>n8n workflow</strong> Reads the customer’s message</li><li><strong>Google Sheet</strong> Gives the product and its facts</li><li><strong>Reply</strong> Answers, and links the right quote form</li></ol></div><figcaption class="cap">How the insurance assistant handled a message.</figcaption></figure>
+<section class="prose"><h2>Insurance inquiry assistant</h2><div class="body"><p>A small non-life insurance agency kept getting the same questions on Messenger. I built an assistant in n8n that answered them, sent the right quotation form and handed over to a person when needed.</p>
+<h3>Answers looked up, not guessed</h3><p>The model fetched product facts from a Google Sheet instead of relying on what it remembered. Changing an answer meant editing a cell.</p>
+<h3>From chat to lead</h3><p>The assistant added the customer’s chat ID to the form link, so a submitted form could be matched to the conversation.</p>
+<h3>How it ended</h3><p>It was working when the agency stopped the project, because other work had priority.</p></div></section>
+<section class="prose"><h2>Wholesale ordering assistant</h2><div class="body"><p>For a frozen-meat distributor I designed an assistant that takes orders by chat, with 16 workflow specifications, a data model, test cases and a client proposal. It was discontinued before the build started.</p>
+<h3>The AI reads, ordinary code decides</h3><p>In the design, the AI only turns a customer’s message or photo into structured data. It never calculates a price or a total. Code checks every amount against the price list, and staff confirm each order.</p>
+<h3>Made for how people chat</h3><p>People send several short messages in a row. The design waits a few seconds, locks the chat, and answers everything once.</p></div></section>
+<section class="prose"><h2>What I would do differently</h2><div class="body"><p>The first assistant did not keep a separate memory for each customer, and it did not filter repeated deliveries of the same message. The second design does both on paper, and answers Facebook at once while the work continues in the background. I would check those points first in any chat automation now.</p></div></section>
+<nav class="next" aria-label="More projects"><a href="../index.html#work">All projects</a><a href="glorycast.html">Next: GloryCast</a></nav>
+</div>
+</main>
+<footer class="contact" id="contact">
+<div class="wrap">
+<h2>Get in touch</h2>
+<p class="open">I’m open to any role in data, automation or software.</p>
+<a class="mail" href="mailto:ernestoilagan08@gmail.com">ernestoilagan08@gmail.com</a>
+<div class="actions">
+<a class="btn solid" href="../resume.html">Resume</a>
+<a class="btn" href="https://github.com/extolhim8">GitHub</a>
+</div>
+</div>
+</footer>
+<div class="wrap foot"><span>Ernesto Ilagan IV</span><span>Quezon City, Philippines</span></div>
+</body>
+</html>

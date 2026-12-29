@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Attendance tracker and annual planner, by Ernesto Ilagan IV</title>
+<meta name="description" content="Google Sheets and Apps Script systems for attendance and annual planning, with backups and a read-only dashboard.">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Attendance tracker and annual planner, by Ernesto Ilagan IV">
+<meta property="og:description" content="Google Sheets and Apps Script systems for attendance and annual planning, with backups and a read-only dashboard.">
+<link rel="canonical" href="https://ernestoilagan.netlify.app/work/google-sheets.html">
+<meta property="og:url" content="https://ernestoilagan.netlify.app/work/google-sheets.html">
+<meta property="og:image" content="https://ernestoilagan.netlify.app/social.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400..800&display=swap">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="wrap top">
+<a href="../index.html">Ernesto Ilagan IV</a>
+<nav aria-label="Main">
+<a href="../index.html#work">Work</a><a href="../index.html#experience">Experience</a><a href="../index.html#skills">Skills</a><a href="../resume.html">Resume</a><a href="#contact">Contact</a>
+</nav>
+</header>
+<main id="main">
+<div class="wrap case-head">
+<h1>Attendance tracker and annual planner</h1>
+<p class="lead">Two Google Sheets systems for church teams. People type into simple tabs, and formulas and scripts do the rest.</p>
+
+<dl class="facts"><div><dt>Status</dt><dd>Attendance tracker in use. Planner being prepared for 2027</dd></div><div><dt>When</dt><dd>August 2026 – present</dd></div><div><dt>My part</dt><dd>Data model, formulas, scripts and dashboard, with Claude as coding assistant</dd></div><div><dt>Built with</dt><dd>Google Sheets formulas, Google Apps Script, HTML, CSS, JavaScript</dd></div></dl>
+</div>
+<div class="wrap">
+<figure><div class="show c-rose"><img class="shot" src="../img/attendance-dashboard-1800.webp" srcset="../img/attendance-dashboard-1000.webp 1000w, ../img/attendance-dashboard-1800.webp 1800w" sizes="(max-width: 1240px) 92vw, 1130px" width="1800" height="1312" alt="The attendance dashboard: totals, a comparison of two events, a monthly bar chart and one row per session" fetchpriority="high"></div><figcaption class="cap">The members’ dashboard, shown with invented names and numbers. <a class="full" href="../img/attendance-dashboard-1800.webp">Open the large picture of the dashboard</a></figcaption></figure>
+<section class="prose"><h2>The problem</h2><div class="body"><p>A worship team records attendance for two monthly events. Members join and leave during the year, dates get canceled, and some absences have a reason. A wide calendar grid is the easiest thing to fill in, and one of the hardest things to analyze.</p></div></section>
+<section class="prose"><h2>Attendance tracker</h2><div class="body"><h3>One formula unpivots two calendars into one table</h3><p>People type into a 12-month grid. A single formula turns both grids into one row per member per session, and applies the rules for canceled dates and mid-year changes. The reports read that table, so the rules live in one place.</p>
+<h3>Safe for several editors</h3><p>Adding or renaming a member updates both attendance tabs. A lock stops two editors from colliding, and duplicates bring up a warning.</p>
+<h3>Backups on the first and third Friday</h3><p>Apps Script has no such schedule, so a weekly trigger checks the date and the last run. It keeps the newest 20 copies and reports success or failure by email.</p>
+<h3>A dashboard that can only read</h3><p>The members’ dashboard is a separate project that asks only for read access, so its code cannot change the attendance data.</p></div></section>
+<section class="prose"><h2>Annual planner</h2><div class="body"><p>This rebuilds an existing church plan for eight groups. Each group has its own tab for its activities, and one formula merges them into a master list, a month calendar, a dashboard and a budget view. It also compares every event with the others:</p>
+<table class="rule"><thead><tr><th scope="col">Warning</th><th scope="col">When it appears</th></tr></thead><tbody>
+<tr><td>Venue conflict</td><td>Same venue, and the times overlap</td></tr>
+<tr><td>Possible venue conflict</td><td>Same venue, but a time is missing</td></tr>
+<tr><td>Time overlap</td><td>Same time, at different venues</td></tr></tbody></table></div></section>
+<section class="prose"><h2>Where it stands</h2><div class="body"><p>The attendance tracker’s scheduled backups have run since November 2026, and the 2026 records were archived when the sheet rolled over to 2027. The annual planner is being prepared for 2027.</p></div></section>
+<nav class="next" aria-label="More projects"><a href="../index.html#work">All projects</a><a href="messenger-assistants.html">Next: Messenger assistants: one built, one designed</a></nav>
+</div>
+</main>
+<footer class="contact" id="contact">
+<div class="wrap">
+<h2>Get in touch</h2>
+<p class="open">I’m open to any role in data, automation or software.</p>
+<a class="mail" href="mailto:ernestoilagan08@gmail.com">ernestoilagan08@gmail.com</a>
+<div class="actions">
+<a class="btn solid" href="../resume.html">Resume</a>
+<a class="btn" href="https://github.com/extolhim8">GitHub</a>
+</div>
+</div>
+</footer>
+<div class="wrap foot"><span>Ernesto Ilagan IV</span><span>Quezon City, Philippines</span></div>
+</body>
+</html>

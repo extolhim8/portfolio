@@ -1,0 +1,5 @@
+# private research, client names and safety items: never publish
+notes/
+__pycache__/
+.claude/settings.local.json
+.env*
