@@ -6,7 +6,7 @@ Read this after [CLAUDE.md](CLAUDE.md). It is a snapshot of now, not a diary. Th
 
 The website is finished and public at https://ernestoilagan.netlify.app: home page, six project pages, resume (page and
 PDF) and a "page not found" page. Netlify project `ernestoilagan`, publish folder `site`, no build step. All pages were
-checked online on 2026-12-29, on desktop and phone size. This repository is public.
+checked online on 2026-12-30. A push publishes by itself, checked the same day: about 16 seconds. This repository is public.
 
 ## How to change something
 
