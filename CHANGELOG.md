@@ -6,7 +6,9 @@ What changed, newest first. Dates are in Philippine time.
 
 ### Added
 - Section "Websites and web apps" with desktop pictures of the GloryCast planner and PlantCard, and web development in the opening lines, the skills and the resume.
-- Links to the public source code of the PTZ camera controller.
+- Links to the public source code of the PTZ camera controller, which may be reused under the MIT License.
+- GitHub profile page with an introduction, name, bio and the website address.
+- Netlify is linked to this repository: a push to `main` that changes the website publishes it.
 
 ### Changed
 - The planner note on the GloryCast page follows the new guest mode.

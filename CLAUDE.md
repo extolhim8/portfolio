@@ -38,8 +38,8 @@ Needs Python with Pillow and pypdf, Node 22 and Google Chrome. There is nothing 
 | `site/*.html`, `site/work/*.html`, the PDF | **Built files. Change the words in `tools/`, then build** |
 | `tools/shots/` | `cdp.mjs` drives Chrome, `qa.mjs` checks, `print.mjs` makes the PDF, `social.mjs` makes the preview picture |
 | `tools/private_check.py` | Looks for private words, phone numbers and keys in the files for GitHub |
-| `netlify.toml` | Publishes the folder `site`, with security headers |
-| `github-profile/README.md` | Draft for Ernesto's GitHub profile page |
+| `netlify.toml` | Publishes the folder `site`, skips pushes that do not change it, sets security headers |
+| `github-profile/README.md` | Text of Ernesto's GitHub profile page. After a change, copy it to the public repository `extolhim8/extolhim8` |
 | `notes/` | Private notes, ignored by git |
 
 ## Rules
@@ -65,7 +65,7 @@ no small all-caps labels, no scripts.
 **Git**: `origin` is on GitHub, branch `main`. Commit with Ernesto's name and the GitHub noreply address, which are set
 for this repository only. The repository is **public** since 2026-12-29: run `tools/private_check.py` and read the changes before every
 push. Ernesto allowed on 2026-12-30 that finished and checked work on this portfolio is committed, pushed and published without asking
-each time. Ask before any other repository becomes public. Each release on Netlify uses credits, so collect changes and publish them together. HANDOFF.md says how to publish.
+each time. Ask before any other repository becomes public. A push to `main` that changes `site/` publishes the website by itself. Each release on Netlify uses credits, so collect changes and push them together.
 
 **Every reply that did work** ends with: summary, what I need from you (with detailed steps for each item), what to test, concerns.
 Do everything that can be done without Ernesto first.

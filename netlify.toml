@@ -1,6 +1,9 @@
 # The site is plain files that are already built, so Netlify only publishes the folder.
 [build]
   publish = "site"
+  # Every release uses credits, so a push that leaves the website alone is skipped. Exit code 0 means skip.
+  # Without a build cache both values are the same. Then it publishes, to be safe.
+  ignore = "test \"$CACHED_COMMIT_REF\" != \"$COMMIT_REF\" && git diff --quiet $CACHED_COMMIT_REF $COMMIT_REF -- site netlify.toml"
 
 [[headers]]
   for = "/*"

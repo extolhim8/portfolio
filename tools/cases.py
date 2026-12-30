@@ -105,7 +105,7 @@ case('ptz-controller.html', 'PTZ camera controller',
 <h3>Smoother zoom</h3><p>Below a certain zoom level, the lens ignores new targets while it is moving. When zoom was held, the picture stood still in 20 to 33% of video frames. Queuing short steps removed those pauses.</p>
 <h3>Sharing the camera</h3><p>The app sends commands without opening the camera’s video. For tracking it reads the picture from OBS, so OBS and Zoom can keep using the camera.</p>'''),
   sec('Following one person', '<p>The app finds people in the picture, compares clothing colors and stays with the one you chose. If that person is lost, the camera holds still instead of jumping to somebody else. Because the picture arrives late, it also predicts where the camera already is. In simulation this took 2 motor starts instead of the 43 my earlier version needed.</p>'),
-  sec('Where it stands', '<p>Manual control has been measured on the real camera. Tracking works in the simulator, and still has to be proven on a real person in a real room. There are 105 automated tests, all passing on December 30, 2026. <a href="https://github.com/extolhim8/ptz-camera-controller">The source code is on GitHub.</a></p>')],
+  sec('Where it stands', '<p>Manual control has been measured on the real camera. Tracking works in the simulator, and still has to be proven on a real person in a real room. There are 105 automated tests, all passing on December 30, 2026. <a href="https://github.com/extolhim8/ptz-camera-controller">The source code is on GitHub</a>, free to reuse under the MIT License.</p>')],
  ('google-sheets.html', 'Attendance tracker and annual planner'),
  btn('Source code on GitHub', 'https://github.com/extolhim8/ptz-camera-controller', True))
 
