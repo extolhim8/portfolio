@@ -31,7 +31,7 @@
 <div class="wrap case-head">
 <h1>PTZ camera controller</h1>
 <p class="lead">A small Windows panel that moves a USB pan-tilt-zoom camera smoothly and stops it reliably. Following one chosen person works in the simulator so far.</p>
-
+<div class="actions"><a class="btn solid" href="https://github.com/extolhim8/ptz-camera-controller">Source code on GitHub</a></div>
 <dl class="facts"><div><dt>Status</dt><dd>Working prototype, still in testing</dd></div><div><dt>When</dt><dd>November 2026 – present</dd></div><div><dt>My part</dt><dd>Requirements, hands-on camera tests and development, with Claude as coding assistant</dd></div><div><dt>Built with</dt><dd>Python, PySide6, DirectShow, ONNX Runtime with YOLOX, OpenCV, OBS WebSocket</dd></div></dl>
 </div>
 <div class="wrap">
@@ -42,14 +42,14 @@
 <h3>Smoother zoom</h3><p>Below a certain zoom level, the lens ignores new targets while it is moving. When zoom was held, the picture stood still in 20 to 33% of video frames. Queuing short steps removed those pauses.</p>
 <h3>Sharing the camera</h3><p>The app sends commands without opening the camera’s video. For tracking it reads the picture from OBS, so OBS and Zoom can keep using the camera.</p></div></section>
 <section class="prose"><h2>Following one person</h2><div class="body"><p>The app finds people in the picture, compares clothing colors and stays with the one you chose. If that person is lost, the camera holds still instead of jumping to somebody else. Because the picture arrives late, it also predicts where the camera already is. In simulation this took 2 motor starts instead of the 43 my earlier version needed.</p></div></section>
-<section class="prose"><h2>Where it stands</h2><div class="body"><p>Manual control has been measured on the real camera. Tracking works in the simulator, and still has to be proven on a real person in a real room. There are 105 automated tests, all passing on December 23, 2026. The source code is private for now.</p></div></section>
+<section class="prose"><h2>Where it stands</h2><div class="body"><p>Manual control has been measured on the real camera. Tracking works in the simulator, and still has to be proven on a real person in a real room. There are 105 automated tests, all passing on December 30, 2026. <a href="https://github.com/extolhim8/ptz-camera-controller">The source code is on GitHub.</a></p></div></section>
 <nav class="next" aria-label="More projects"><a href="../index.html#work">All projects</a><a href="google-sheets.html">Next: Attendance tracker and annual planner</a></nav>
 </div>
 </main>
 <footer class="contact" id="contact">
 <div class="wrap">
 <h2>Get in touch</h2>
-<p class="open">I’m open to any role in data, automation or software.</p>
+<p class="open">I’m open to any role in data, automation, web or software.</p>
 <a class="mail" href="mailto:ernestoilagan08@gmail.com">ernestoilagan08@gmail.com</a>
 <div class="actions">
 <a class="btn solid" href="../resume.html">Resume</a>

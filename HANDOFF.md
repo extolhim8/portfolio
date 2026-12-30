@@ -1,4 +1,4 @@
-# Handoff, 2026-12-29
+# Handoff, 2026-12-30
 
 Read this after [CLAUDE.md](CLAUDE.md). It is a snapshot of now, not a diary. The history is in [CHANGELOG.md](CHANGELOG.md).
 
@@ -21,9 +21,13 @@ checked online on 2026-12-29, on desktop and phone size. This repository is publ
 
 ## Next steps
 
-1. After January 1, 2027: check that "Official release January 1, 2027" for GloryCast is still right (`tools/home.py`, `tools/cases.py`, `tools/resume.py`).
-2. The GitHub profile page: create the public repository `extolhim8/extolhim8` from `github-profile/README.md`, after Ernesto's yes.
-3. When the church website launches: ask whether it may be named and linked.
+1. If the repository is not linked to Netlify yet: the GitHub app of Netlify needs access to `extolhim8/portfolio` (GitHub → Settings →
+   Applications → Netlify → Configure, which asks for a one-time code). Then link it in the Netlify project, branch `main`, publish folder `site`.
+2. After January 1, 2027: check that "Official release January 1, 2027" for GloryCast is still right (`tools/home.py`, `tools/cases.py`, `tools/resume.py`).
+3. The GitHub profile page: create the public repository `extolhim8/extolhim8` from `github-profile/README.md`, after Ernesto's yes.
+4. When the church website launches: ask whether it may be named and linked.
+5. The public `extolhim8/ptz-camera-controller` is a cleaned copy with its own history. When the private project changes, copy the
+   code over by hand and leave the working notes out.
 
 ## Traps
 

@@ -53,7 +53,7 @@ case('glorycast.html', 'GloryCast',
   sec('Where it stands', '<p>It runs services at my own church, and the worship team plans with it. The planner is open to anyone. Early versions are already on GitHub, and the official release date is January 1, 2027. The source code is private.</p>')],
  ('church-website.html', 'Church website that syncs with a spreadsheet'),
  btn('Open the planner', 'https://glorycast.netlify.app', True) + btn('Releases on GitHub', 'https://github.com/extolhim8/glorycast-releases/releases'),
- 'The planner first asks who you are. Choose “Try it with an example” to see a sample service with three old hymns.')
+ 'The planner first asks who you are. Choose “Look around as a guest” to see an example church with old hymns.')
 
 case('church-website.html', 'Church website that syncs with a spreadsheet',
  'A public website for a local church, with an admin panel, member accounts and a two-way link to the office’s Google Sheet.',
@@ -105,8 +105,9 @@ case('ptz-controller.html', 'PTZ camera controller',
 <h3>Smoother zoom</h3><p>Below a certain zoom level, the lens ignores new targets while it is moving. When zoom was held, the picture stood still in 20 to 33% of video frames. Queuing short steps removed those pauses.</p>
 <h3>Sharing the camera</h3><p>The app sends commands without opening the camera’s video. For tracking it reads the picture from OBS, so OBS and Zoom can keep using the camera.</p>'''),
   sec('Following one person', '<p>The app finds people in the picture, compares clothing colors and stays with the one you chose. If that person is lost, the camera holds still instead of jumping to somebody else. Because the picture arrives late, it also predicts where the camera already is. In simulation this took 2 motor starts instead of the 43 my earlier version needed.</p>'),
-  sec('Where it stands', '<p>Manual control has been measured on the real camera. Tracking works in the simulator, and still has to be proven on a real person in a real room. There are 105 automated tests, all passing on December 23, 2026. The source code is private for now.</p>')],
- ('google-sheets.html', 'Attendance tracker and annual planner'))
+  sec('Where it stands', '<p>Manual control has been measured on the real camera. Tracking works in the simulator, and still has to be proven on a real person in a real room. There are 105 automated tests, all passing on December 30, 2026. <a href="https://github.com/extolhim8/ptz-camera-controller">The source code is on GitHub.</a></p>')],
+ ('google-sheets.html', 'Attendance tracker and annual planner'),
+ btn('Source code on GitHub', 'https://github.com/extolhim8/ptz-camera-controller', True))
 
 case('google-sheets.html', 'Attendance tracker and annual planner',
  'Two Google Sheets systems for church teams. People type into simple tabs, and formulas and scripts do the rest.',

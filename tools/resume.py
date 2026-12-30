@@ -8,7 +8,7 @@ experience = [
   'Convert and migrate healthcare data from legacy applications into an electronic health record system.',
   'Collect, transform, validate and load data (ETL) with SQL Server (SSMS), MySQL and Excel.',
   'Write and maintain Python and PowerShell scripts, and update the XML configuration used for conversions.',
-  'Run scripts and solve problems over RDP, SSH and Linux, and receive client data through SFTP and managed file transfer.',
+  'Run scripts and solve problems over RDP, SSH and Linux, and receive client data through SFTP.',
   'Work with clients by email and phone, manage cases in Salesforce, and follow HIPAA requirements.']),
  ('Data Engineer, part-time', 'Something Something Digital', 'Aug 2026 – present', [
   'Convert and migrate client data from Google Sheets into the Productive app through API integrations.',
@@ -18,7 +18,7 @@ experience = [
   'Developed and scheduled PHP automation with Linux crontab and Windows Task Scheduler.',
   'Wrote Python tools for text-to-JSON conversion and database lookups.',
   'Supported the move to a web-based system, meant to reduce operating cost.',
-  'Gave IT support to departments, solved database, application and Linux problems, and documented scripts and workflows.']),
+  'Gave IT support, solved database, application and Linux problems, and documented scripts and workflows.']),
  ('Web and Software Developer', 'Freelance', 'Nov 2024 – present', [
   'Designed and published two websites with Canva: one for an insurance agency (2024) and one for a construction and engineering company (2025).',
   'Developing a website and admin system for a local church (Next.js, Payload CMS, PostgreSQL), with two-way Google Sheet sync that stores conflicts for an admin to settle. Not launched yet.']),
@@ -51,7 +51,7 @@ def group(h, items, note=''): return f'<section><h2>{h}</h2>{note and f"<p class
 page('resume.html', 'Resume of Ernesto Ilagan IV', 'Resume of Ernesto Ilagan IV, computer engineer: data conversion, automation and software development.', f'''@@NAV@@
 <main id="main" class="wrap cv">
 <h1>Ernesto Ilagan IV</h1>
-<p class="cv-line">Computer engineer working in data conversion and automation. Quezon City, Philippines</p>
+<p class="cv-line">Computer engineer working in data conversion, automation and web development. Quezon City, Philippines</p>
 <p class="cv-line">{MAIL} <a href="{SITE_URL}">{SITE_URL.split('//')[1]}</a> <a href="https://github.com/extolhim8">github.com/extolhim8</a></p>
 <div class="actions"><a class="btn solid" href="Ernesto-Ilagan-IV-Resume.pdf">Download as PDF</a></div>
 {group('Experience', experience)}
@@ -59,7 +59,8 @@ page('resume.html', 'Resume of Ernesto Ilagan IV', 'Resume of Ernesto Ilagan IV,
 <dl class="cv-skills">
 <dt>Data</dt><dd>SQL Server (SSMS), MySQL, PostgreSQL, SQLite, Excel, Google Sheets, data mapping and migration, XML, JSON, pandas and PySpark (coursework)</dd>
 <dt>Automation</dt><dd>Python, PowerShell, PHP, n8n, Make.com, Google Apps Script, crontab, Windows Task Scheduler, API integrations</dd>
-<dt>Software</dt><dd>C#, .NET (WPF, WinForms), TypeScript, JavaScript, Next.js, Node.js, PySide6, HTML, CSS, Git</dd>
+<dt>Web</dt><dd>HTML, CSS, JavaScript, TypeScript, React, Next.js, Node.js, PHP, Payload CMS, Tailwind CSS, Netlify</dd>
+<dt>Software</dt><dd>C#, .NET (WPF, WinForms), Python (PySide6, Kivy), Git</dd>
 <dt>Systems</dt><dd>Linux, SSH, RDP, VPN, FTP and SFTP, Salesforce, Confluence</dd>
 </dl></section>
 {group('Projects', projects_cv, 'Built with AI coding assistants, mostly Claude Code. I set the requirements, test the results and decide what ships.')}

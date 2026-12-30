@@ -70,7 +70,7 @@ work = f'''
 <h3>PTZ camera controller</h3>
 <p>A small Windows panel that moves a USB pan-tilt-zoom camera smoothly and stops it reliably. Following one chosen person works in the simulator so far.</p>
 <p class="meta"><strong>Working prototype, still in testing.</strong> Python, PySide6, ONNX Runtime, OpenCV</p>
-<a class="go main" href="work/ptz-controller.html">How the controller works</a>
+<a class="go main" href="work/ptz-controller.html">How the controller works</a><a class="go" href="https://github.com/extolhim8/ptz-camera-controller">Source code</a>
 </div>
 </article>
 
@@ -87,11 +87,37 @@ work = f'''
 </div>'''
 
 small = [
- ('Websites for two small businesses', 'Designed and published as a freelancer, for an insurance agency in 2024 and a construction and engineering company in 2025.', 'Live client sites, kept private. Canva, Jotform'),
  ('LEAP learning portal', 'College design project where I was the research leader of a team of four: a customized Moodle site on a Raspberry Pi touchscreen device, tried by 100 students and teachers.', 'Finished, 2024. Moodle, SCSS, Raspberry Pi'),
  ('Data science salaries', 'Cleaned and explored a public salary dataset in pandas, then repeated the work in PySpark.', 'College coursework, 2023. Python, pandas, PySpark'),
  ('Chord Transpose: Notes', 'A mobile app that keeps lyrics and chords together and changes the key with a slider.', 'Internship project, 2023. Python, Kivy, SQLite'),
 ]
+websites = [
+ ('Church website and admin system', 'Public pages, member accounts, bookings, an admin panel and a database, with 361 automated tests. <a href="work/church-website.html">How the website works</a>', 'In review by the church. Next.js, React, TypeScript, PostgreSQL'),
+ ('This portfolio', 'Light pages without JavaScript, checked at three screen sizes and for keyboard use. <a href="https://github.com/extolhim8/portfolio">Source code on GitHub</a>', 'HTML, CSS, Python'),
+ ('Two business websites', 'Designed and published as a freelancer, for an insurance agency in 2024 and a construction and engineering company in 2025.', 'Live client sites, kept private. Canva, Jotform'),
+]
+def row_list(items): return '\n'.join(f'<div class="row"><h3>{a}</h3><p>{b}</p><p class="side">{c}</p></div>' for a, b, c in items)
+web = f'''
+<div class="work">
+<article class="piece w6">
+<div class="panel c-lilac">{img('planner-desktop', 'The GloryCast planner on a computer, with a menu on the left and three hymns in the running order', '(max-width: 700px) 105vw, 660px', cls='bleed')}</div>
+<div class="text">
+<h3>GloryCast planner</h3>
+<p>A web app for worship teams that installs on a phone, works without internet and changes with the person’s role. Anyone can look around as a guest.</p>
+<p class="meta"><strong>Live on the web.</strong> JavaScript, HTML, CSS, Google Apps Script</p>
+<a class="go main" href="https://glorycast.netlify.app">Open the planner</a>
+</div>
+</article>
+<article class="piece w6">
+<div class="panel c-mint">{img('plantcard-web', 'The start page of PlantCard in a browser, with buttons to learn, play online or practice', '(max-width: 700px) 105vw, 660px', cls='bleed')}</div>
+<div class="text">
+<h3>PlantCard in the browser</h3>
+<p>The whole game as a web app, with sign-in, online matches, ranks and five languages, on a server I wrote for it.</p>
+<p class="meta"><strong>Live on the web.</strong> JavaScript, HTML, CSS, Node.js. The first load can take up to a minute</p>
+<a class="go main" href="https://plantcard-b3zo.onrender.com">Play in the browser</a>
+</div>
+</article>
+</div>'''
 rows = '\n'.join(f'<div class="row"><h3>{a}</h3><p>{b}</p><p class="side">{c}</p></div>' for a, b, c in small)
 
 jobs = [
@@ -116,7 +142,7 @@ home = f'''
 <div class="wrap hero-grid">
 <div>
 <h1>Ernesto Ilagan IV</h1>
-<p class="lead">I’m a computer engineer working in data conversion and automation. I move data between systems, automate the steps around it, and build the software when no ready product fits.</p>
+<p class="lead">I’m a computer engineer working in data conversion, automation and web development. I move data between systems, automate the steps around it, and build websites and software from the first plan to the live version.</p>
 <p class="now">I convert healthcare data at Infinit-O. Outside work I built GloryCast, presentation software for church services.</p>
 <div class="actions"><a class="btn solid" href="#work">See the work</a><a class="btn" href="resume.html">Resume</a></div>
 </div>
@@ -132,19 +158,28 @@ home = f'''
 <dl class="facts">
 <div><dt>Now</dt><dd>Data Conversion Specialist at Infinit-O, and part-time Data Engineer</dd></div>
 <div><dt>Data and automation</dt><dd>SQL Server, MySQL, Python, PowerShell, n8n, Make.com, Google Sheets</dd></div>
-<div><dt>Software</dt><dd>C# and .NET, TypeScript, JavaScript, PHP</dd></div>
+<div><dt>Web and software</dt><dd>TypeScript, JavaScript, Next.js, React, HTML and CSS, PHP, C# and .NET</dd></div>
 <div><dt>Education</dt><dd>BS Computer Engineering, Polytechnic University of the Philippines, 2024</dd></div>
 </dl>
 </div>
 
 <section class="wrap block" id="work">
 <div class="intro"><h2>Selected work</h2>
-<p>The source code of most projects is private. I’m glad to walk through my own projects on a call.</p></div>
+<p>You can read the code of the PTZ camera controller and of this website on GitHub. I’m glad to walk through my other projects on a call.</p></div>
 {work}
 </section>
 
+<section class="wrap block" id="websites">
+<div class="intro"><h2>Websites and web apps</h2>
+<p>I build for the web, from simple pages to full systems with accounts, an admin panel and a database.</p></div>
+{web}
+<div class="rows" style="margin-top:48px">
+{row_list(websites)}
+</div>
+</section>
+
 <section class="wrap block">
-<h2>Client work and earlier projects</h2>
+<h2>Earlier projects</h2>
 <div class="rows" style="margin-top:28px">
 {rows}
 </div>
@@ -164,7 +199,8 @@ home = f'''
 <dl class="skills">
 <dt>Data</dt><dd>SQL Server (SSMS), MySQL, PostgreSQL, SQLite, Excel, Google Sheets, data mapping and migration, XML and JSON</dd>
 <dt>Automation</dt><dd>Python, PowerShell, PHP, n8n, Make.com, Google Apps Script, crontab, Windows Task Scheduler, API integrations</dd>
-<dt>Software</dt><dd>C# and .NET (WPF, WinForms), TypeScript, Next.js, JavaScript, Node.js, PySide6, HTML and CSS, Git</dd>
+<dt>Web</dt><dd>HTML, CSS, JavaScript, TypeScript, React, Next.js, Node.js, PHP, Payload CMS, Tailwind CSS, Netlify, Render, pages that work on phones and with a keyboard</dd>
+<dt>Software</dt><dd>C# and .NET (WPF, WinForms), Python (PySide6, Kivy), Git</dd>
 <dt>Systems and support</dt><dd>Linux, SSH, RDP, VPN, FTP and SFTP, Salesforce cases, Confluence, client email and phone support</dd>
 </dl>
 <h3 style="margin-top:44px">How I work</h3>
@@ -183,4 +219,4 @@ home = f'''
 </section>
 </main>
 '''
-page('index.html', 'Ernesto Ilagan IV, data conversion and automation', 'Computer engineer in Quezon City working in data conversion, automation and software. Maker of GloryCast, PlantCard and other tools.', home, home=True)
+page('index.html', 'Ernesto Ilagan IV, data, automation and web development', 'Computer engineer in Quezon City working in data conversion, automation and web development. Maker of GloryCast, PlantCard and other tools.', home, home=True)

@@ -110,6 +110,7 @@ section.block { padding-block: clamp(56px, 8vw, 104px) 0; }
 .go:not(.main), .piece .text p { position: relative; z-index: 1; }
 .piece:has(.main:hover) .panel { outline: 3px solid var(--ink); outline-offset: 3px; }
 .w12 { grid-column: span 12; }
+.w6 { grid-column: span 6; }
 .w7 { grid-column: span 7; }
 .w5 { grid-column: span 5; }
 
@@ -265,7 +266,7 @@ table.rule { width: 100%; border-collapse: collapse; font-size: 16px; }
 
 @media (max-width: 700px) {
   body { font-size: 16.5px; }
-  .w7, .w5 { grid-column: span 12; }
+  .w7, .w6, .w5 { grid-column: span 12; }
   .panel { height: clamp(290px, 82vw, 420px); }
   .panel .pair { align-items: flex-start; }
   .panel .pair.three .phone { width: 44%; }

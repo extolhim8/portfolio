@@ -84,7 +84,7 @@ def page(path, title, desc, body, up='', home=False):
 <footer class="contact" id="contact">
 <div class="wrap">
 <h2>Get in touch</h2>
-<p class="open">I’m open to any role in data, automation or software.</p>
+<p class="open">I’m open to any role in data, automation, web or software.</p>
 {mail}
 <div class="actions">
 <a class="btn solid" href="{cv[0]}">{cv[1]}</a>

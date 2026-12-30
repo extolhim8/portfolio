@@ -39,9 +39,10 @@ from them without the old conversation.
 4. **`CLAUDE.md`**: only if a rule, command or file changed.
 5. **Privacy check** before every commit. Read `git diff --cached --name-only` and search the staged
    text for the names listed in `notes/PRIVATE.md`. Nothing from `notes/` may be staged.
-6. **Commit** with a clear message. **Push** to `origin` when Ernesto has asked for the work to be
-   saved online. Never force-push.
-7. The repository and the website are public since 2026-12-29. Making anything else public (a profile page,
+6. **Commit** with a clear message, **push** to `origin` and publish. Ernesto allowed this on 2026-12-30 for
+   finished and checked work on this portfolio. Never force-push.
+7. The repository and the website are public since 2026-12-29. Before any other repository becomes public, check its
+   whole history for keys, personal data and private notes, and publish a cleaned copy with a new history if needed. Making anything else public (a profile page,
    another repository) needs Ernesto's yes for that step.
 
 If the context is nearly full, write at least "Where the work stopped", the half-done files and

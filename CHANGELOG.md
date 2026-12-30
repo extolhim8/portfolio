@@ -2,6 +2,15 @@
 
 What changed, newest first. Dates are in Philippine time.
 
+## 2026-12-30
+
+### Added
+- Section "Websites and web apps" with desktop pictures of the GloryCast planner and PlantCard, and web development in the opening lines, the skills and the resume.
+- Links to the public source code of the PTZ camera controller.
+
+### Changed
+- The planner note on the GloryCast page follows the new guest mode.
+
 ## 2026-12-29
 
 ### Added

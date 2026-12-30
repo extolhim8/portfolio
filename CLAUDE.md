@@ -64,7 +64,8 @@ no small all-caps labels, no scripts.
 
 **Git**: `origin` is on GitHub, branch `main`. Commit with Ernesto's name and the GitHub noreply address, which are set
 for this repository only. The repository is **public** since 2026-12-29: run `tools/private_check.py` and read the changes before every
-push. Each release on Netlify uses credits, so collect changes and publish them together. HANDOFF.md says how to publish.
+push. Ernesto allowed on 2026-12-30 that finished and checked work on this portfolio is committed, pushed and published without asking
+each time. Ask before any other repository becomes public. Each release on Netlify uses credits, so collect changes and publish them together. HANDOFF.md says how to publish.
 
 **Every reply that did work** ends with: summary, what I need from you (with detailed steps for each item), what to test, concerns.
 Do everything that can be done without Ernesto first.

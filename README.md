@@ -3,7 +3,7 @@
 **See the website: [ernestoilagan.netlify.app](https://ernestoilagan.netlify.app)**
 
 This is the source of my portfolio website. I’m a computer engineer in Quezon City, Philippines. I work in data
-conversion, automation and software.
+conversion, automation and web development.
 
 | Project | What it is | Status |
 |---|---|---|
@@ -11,7 +11,7 @@ conversion, automation and software.
 | Download, Process and Track automation | Work project I led: client files from download to delivery. n8n, PHP | Built at work, 2025–2026 |
 | Church website | Public site and admin panel, with two-way Google Sheet sync. TypeScript, Next.js, PostgreSQL | In review by the church |
 | PlantCard | Two-player card game for [Android](https://play.google.com/store/apps/details?id=ph.plantcard.twa) and the browser. JavaScript, Node.js | Released |
-| PTZ camera controller | Windows panel for USB pan-tilt-zoom cameras, with person tracking in simulation. Python | Prototype in testing |
+| [PTZ camera controller](https://github.com/extolhim8/ptz-camera-controller) | Windows panel for USB pan-tilt-zoom cameras, with person tracking in simulation. Python | Prototype in testing |
 | Attendance tracker and annual planner | Google Sheets systems with Apps Script | Tracker in use |
 | Messenger assistants | One built with n8n and OpenAI, one designed | Discontinued |
 | [The Bontoc](https://the-bontoc.netlify.app) | Website built from a Word document by a Python script | Live |
